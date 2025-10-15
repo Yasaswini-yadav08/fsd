@@ -19,10 +19,11 @@ function Counter() {
     <div>
       <h1>Counter</h1>
       <p>Current Count: {count}</p>
-      <button onClick={increment}>Increment</button>
+      <button onClick={increment}>INCREMENT</button>
       <button onClick={decrement}>Decrement</button>
     </div>
   );
 }
+
 
 export default Counter;
